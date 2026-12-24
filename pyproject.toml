@@ -1,0 +1,38 @@
+[project]
+name = "anti-afk"
+version = "1.0.0"
+description = "Windows Anti-AFK utility using Win32 hardware scancodes, CSPRNG timing, interactive keycaps, and a click-through HUD overlay."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+authors = [
+  { name = "bepaal78-jpg" },
+]
+keywords = ["windows", "anti-afk", "sendinput", "scancode", "tkinter", "overlay", "gaming"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Win32 (MS Windows)",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/bepaal78-jpg/anti-afk"
+Repository = "https://github.com/bepaal78-jpg/anti-afk"
+Issues = "https://github.com/bepaal78-jpg/anti-afk/issues"
+Changelog = "https://github.com/bepaal78-jpg/anti-afk/blob/main/CHANGELOG.md"
+
+[tool.ruff]
+line-length = 115
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

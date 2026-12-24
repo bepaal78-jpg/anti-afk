@@ -1,0 +1,31 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local user runtime config (see config.example.json)
+config.json
+.anti_afk_*.tmp
+
+# Virtual environments & build artifacts
+.venv/
+venv/
+dist/
+build/
+release-assets/
+
+# Secrets & OS/IDE junk
+.env
+.env.*
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

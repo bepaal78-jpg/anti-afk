@@ -1,0 +1,21 @@
+{
+  "use_w": true,
+  "use_a": true,
+  "use_s": true,
+  "use_d": true,
+  "use_space": true,
+  "extra_keys": "",
+  "min_wait_sec": 2.0,
+  "max_wait_sec": 15.0,
+  "min_hold_ms": 120,
+  "max_hold_ms": 850,
+  "allow_combos": true,
+  "start_countdown": true,
+  "always_on_top": false,
+  "toggle_hotkey": "F6",
+  "sound_enabled": true,
+  "overlay_mode": "active_only",
+  "overlay_position": "top_right",
+  "overlay_opacity": 0.9,
+  "auto_stop_minutes": 0
+}
